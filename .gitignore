@@ -1,0 +1,17 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+cache/
+
+# downloaded datasets (the notebooks fetch them again when needed)
+data/
+
+# generated files and the book itself
+*.dot
+*.pdf
+
+# scratch files written by mglearn when it draws trees
+tmp
+tmp.png

@@ -1,0 +1,18 @@
+# Python 3.12. Pinned on purpose:
+# - scikit-learn 1.7 still has the `penalty` and `C` parameters the book teaches
+#   (1.10 removed `penalty` and deprecated `C`).
+# - scipy must stay below 1.17: NMF in scikit-learn 1.7 fails with newer versions.
+# - pandas 2.3 keeps nanosecond timestamps, which the book's bike-rental code assumes.
+numpy==2.3.5
+scipy==1.16.3
+pandas==2.3.3
+matplotlib==3.10.9
+scikit-learn==1.7.2
+mglearn==0.2.0
+graphviz==0.21
+nltk==3.10.4
+spacy==3.8.21
+# spaCy's small English model (13 MB), from its official GitHub releases
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+jupyterlab==4.7.0
+ipykernel==7.4.0
